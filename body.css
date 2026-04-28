@@ -1,0 +1,48 @@
+/* body{
+    background-color: goldenrod;
+    text-align: center;
+    color: azure;
+    font-size: 1.9rem;
+    margin-top: 100px;
+    font-weight: bold;
+    font-family: serif;
+} */
+
+button{
+    background-color: crimson;
+    margin: 0px;
+    width: 125px;
+    color: white;
+    height: 77px;
+    font-weight: bold;
+    font-size: 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    padding: 20px;
+    text-align: center;
+}
+
+button:hover{
+    background-color: magenta;
+    color: palegoldenrod;
+    transition: 0.5s;
+}
+
+button:active{
+    background-color: powderblue;
+    transform: scale(0.95);
+}
+
+#taskInput{
+    background-color: lightslategray;
+    margin: 0px;
+    width: 165px;
+    height: 37px;
+    font-weight: bold;
+    font-size: 1.7rem;
+    border-radius: 5px;
+    cursor: pointer;
+    color: powderblue;
+    text-align: center;
+    padding: 20px;
+}

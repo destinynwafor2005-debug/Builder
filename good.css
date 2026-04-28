@@ -1,0 +1,77 @@
+body{
+    background-image: url(Dell.jpg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0px;
+    color: whitesmoke;
+  
+}
+
+.kelebu{
+    display: flex;
+    justify-content: space-between;
+    gap: 3rem;
+    text-align: center;
+    text-transform: uppercase;
+    text-decoration: dotted;
+    text-overflow: clip;
+    text-shadow: 0px 0px 9px rebeccapurple;
+    gap: 3rem;
+    box-shadow: 0px 0px 90px gold;
+    height: 70px;
+    box-decoration-break: slice;
+    border-radius: 3rem;
+    overflow: hidden;
+}
+
+.kelebu ul{
+    list-style: georgian;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+   gap: 2.1rem;
+
+}
+
+.grow{
+    box-shadow: 0px 0px 20px red;
+    text-align: center;
+    height: 600px;
+    border-radius: 5rem;
+    width: 100%;
+}
+
+.fast{
+    background-color: goldenrod;
+    border-radius: 50px;
+    height: 150px;
+    font-weight: bolder;
+    font-size: 1.1rem;
+    align-items: center;
+    width: 95%;
+    margin-left: 27px;
+    color: blue;
+}
+
+.few{
+    background-color:blue;
+    border-radius: 50px;
+    height: 230px;
+    font-weight: bolder;
+    font-size: 1.1rem;
+    align-items: center;   
+    width: 95%;
+    margin-left: 27px;
+    color: goldenrod;
+}
+.forward{
+   background-color: goldenrod;
+    border-radius: 50px;
+    height: 150px;
+    font-weight: bolder;
+    font-size: 1.1rem;
+    align-items: center;
+    width: 95%;
+    margin-left: 27px;  
+    color: blue;
+}

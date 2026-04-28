@@ -1,0 +1,28 @@
+body{
+    text-align: center;
+    margin-top: 100px;
+    font-family: Verdana;
+    font-size: 1.5rem;
+    color: black;
+    transition: 0.5s;
+}
+
+button{
+    background-color: brown;
+    margin: 0px;
+    padding: 10px 20px;
+    font-size: 1.9rem;
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: turquoise;
+    color: wheat;
+    transition: 0.9s;
+}
+
+button:active{
+    background-color: black;
+    transform: scale(0.95);
+}

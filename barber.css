@@ -1,0 +1,41 @@
+*{
+    text-align: center;
+    margin: 0px;
+    font-family: Permanent marker monospace;
+    padding: 20px;
+    font-size: 1.7rem;
+    font-weight: bold;
+}
+
+button{
+    background-color: chocolate;
+    width: 150px;
+    height: 120px;
+    border-radius: 15px;
+}
+
+button:hover{
+    background-color: cornflowerblue;
+    color: white;
+    transition: 0.7s;
+}
+
+button:active{
+    background-color: cornsilk;
+    transform: scale(0.95);
+}
+
+input{
+    width: 250px;
+    height: 70px;
+    border-radius: 17px;
+}
+
+
+#service{
+     background-color: #55a3f0;
+    width: 520px;
+    height: 150px;
+    border-radius: 17px;
+}
+
